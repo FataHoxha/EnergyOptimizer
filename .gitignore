@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# SQLite database (for local/dev only)
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Test & coverage
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.cache/
+
+# Ruff, mypy, and other tooling caches
+.mypy_cache/
+.ruff_cache/
+
+# IDE / Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific
+.DS_Store
+Thumbs.db
